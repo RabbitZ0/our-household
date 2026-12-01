@@ -37,14 +37,7 @@
       "done": false
     }
   ],
-  "groceries": [
-    {
-      "id": "mwu38bommila3",
-      "item": "Toilet paper",
-      "by": "michael",
-      "done": false
-    }
-  ],
+  "groceries": [],
   "meals": [],
   "bills": [
     {
