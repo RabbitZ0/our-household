@@ -37,7 +37,14 @@
       "done": false
     }
   ],
-  "groceries": [],
+  "groceries": [
+    {
+      "id": "mx62k2x8s1w29",
+      "item": "Milk",
+      "by": "michael",
+      "done": false
+    }
+  ],
   "meals": [],
   "bills": [
     {
